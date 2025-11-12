@@ -7,6 +7,7 @@
     "reset-project": "node ./scripts/reset-project.js",
     "android": "expo start --android",
     "ios": "expo start --ios",
+    "prebuild": "npx expo prebuild && npx expo prebuild --clean",
     "web": "expo start --web",
     "lint": "expo lint"
   },
